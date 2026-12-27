@@ -4,7 +4,7 @@
 
 ### Findings
 
-<p align="center"><b>2</b> reported &nbsp;·&nbsp; <b>1</b> fixed &nbsp;·&nbsp; <b>0</b> turned down &nbsp;·&nbsp; <b>1</b> waiting</p>
+<p align="center"><b>3</b> reported &nbsp;·&nbsp; <b>1</b> fixed &nbsp;·&nbsp; <b>0</b> turned down &nbsp;·&nbsp; <b>1</b> deferred &nbsp;·&nbsp; <b>1</b> waiting</p>
 
 **Quantitative data and code**
 
@@ -12,6 +12,12 @@
 |:---|:---|---:|---:|:---|
 | **[A balance sheet asked for as of a day leaves out the amended filing](https://github.com/elostirion-corp/findings/tree/main/ELO-0001/v1)**<br>QuantumScape's total liabilities at 31 December 2020, asked for as of 10 May 2021 | [edgartools](https://github.com/dgunning/edgartools) | [713,293,000&nbsp;USD](https://www.sec.gov/Archives/edgar/data/1811414/000156459021025287/0001564590-21-025287-index.htm) | 23,594,000&nbsp;USD | [Reported, waiting](https://github.com/dgunning/edgartools/issues/2257) |
 | **[An inflation bond's index ratio ends one unit below the Treasury's](https://github.com/elostirion-corp/findings/tree/main/ELO-0003/v1)**<br>CUSIP 912810FD5, index ratio of 11 September 2026 | [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | [2.06468](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/tips_cpi_data_detail?fields=cusip,index_date,ref_cpi,index_ratio&filter=cusip:eq:912810FD5,index_date:eq:2026-09-11) | 2.06467 | [Fixed by Elostirion, merged by the project](https://github.com/JerBouma/FinanceToolkit/pull/1106) |
+
+**AI evaluation**
+
+| Finding | Project | At the source | The tool showed | Where it stands |
+|:---|:---|---:|---:|:---|
+| **[A right answer written in two equal forms can be marked wrong](https://github.com/elostirion-corp/findings/tree/main/ELO-0004/v1)**<br>Answers whose last box holds a chain a = b = c, each value marked right alone, ArXivMath, January and February 2026 | [inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | [31](https://huggingface.co/datasets?author=MathArena&search=arxivmath-0) | 0 | [Deferred by the project](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7641) |
 
 Each has its program, what it printed and the source to compare it with, in [findings](https://github.com/elostirion-corp/findings). What a project turns down stays listed.
 
