@@ -25,4 +25,4 @@ Each has its program, what it printed and the source to compare it with, in [fin
 
 The lab's first product, in development: how many of the payment alerts that a bank closed as harmless could still be wrong? [elostirion.us/orthanc](https://elostirion.us/orthanc/)
 
-<sub>Elostirion Corporation is being formed in Delaware. Elostirion stays accountable for any AI-assisted work. Aryan R., the founder, reads every report before it is sent and answers for it. Something here is wrong? [Tell the lab](https://elostirion.us/about/#investors).</sub>
+<sub>Elostirion Corporation is being formed in Delaware. Aryan R., the founder, reads every report before it is sent and answers for it. Something here is wrong? [Tell the lab](https://elostirion.us/about/#investors).</sub>
