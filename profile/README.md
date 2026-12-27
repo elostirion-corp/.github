@@ -1,0 +1,28 @@
+<p align="center"><a href="https://elostirion.us"><img src="banner.png" width="100%" alt="As filed. As found. Is this number right? A dark tower of horned blades holding a glass stone."></a></p>
+
+**Elostirion is a research lab.** We look for wrong figures in the public data and code that finance and AI run on, settle them at the source, and take them to the people who can fix them.
+
+### Findings
+
+<p align="center"><b>1</b> reported &nbsp;·&nbsp; <b>0</b> accepted &nbsp;·&nbsp; <b>0</b> turned down &nbsp;·&nbsp; <b>1</b> waiting</p>
+
+**Finance data and code**
+
+| Finding | Project | At the source | The tool showed | Where it stands |
+|:---|:---|---:|---:|:---|
+| **[A balance sheet asked for as of a day leaves out the amended filing](https://github.com/elostirion-corp/findings/tree/main/ELO-0001/v1)**<br>QuantumScape's total liabilities at 31 December 2020, asked for as of 10 May 2021 | [edgartools](https://github.com/dgunning/edgartools) | [713,293,000&nbsp;USD](https://www.sec.gov/Archives/edgar/data/1811414/000156459021025287/0001564590-21-025287-index.htm) | 23,594,000&nbsp;USD | [Reported, waiting](https://github.com/dgunning/edgartools/issues/2257) |
+
+Each has its program, what it printed and the source to compare it with, in [findings](https://github.com/elostirion-corp/findings). What a project turns down stays listed.
+
+### How a finding is settled
+
+- **At the source.** The filing, the paper or the standard decides. Never a majority of copies.
+- **Twice.** A figure we work out ourselves is worked out twice, separately, and held back while the two differ.
+- **Upstream.** Each report goes to the project's own tracker. The maintainers decide. A security fault goes to them privately first.
+- **For good.** Each finding keeps its day and its versions. What proves wrong is marked withdrawn, and stays.
+
+### Project Orthanc
+
+The lab's first product, in development: how many of the payment alerts that a bank closed as harmless could still be wrong? [elostirion.us/orthanc](https://elostirion.us/orthanc/)
+
+<sub>Elostirion Corporation is being formed in Delaware. Elostirion stays accountable for any AI-assisted work. Aryan R., the founder, reads every report before it is sent and answers for it. Something here is wrong? [Tell the lab](https://elostirion.us/about/#investors).</sub>
