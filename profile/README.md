@@ -4,7 +4,7 @@
 
 ### Findings
 
-<p align="center"><b>3</b> reported &nbsp;·&nbsp; <b>1</b> fixed &nbsp;·&nbsp; <b>0</b> turned down &nbsp;·&nbsp; <b>1</b> deferred &nbsp;·&nbsp; <b>1</b> waiting</p>
+<p align="center"><b>4</b> reported &nbsp;·&nbsp; <b>1</b> fixed &nbsp;·&nbsp; <b>0</b> turned down &nbsp;·&nbsp; <b>1</b> deferred &nbsp;·&nbsp; <b>2</b> waiting</p>
 
 **Quantitative data and code**
 
@@ -18,6 +18,7 @@
 | Finding | Project | At the source | The tool showed | Where it stands |
 |:---|:---|---:|---:|:---|
 | **[A right answer written in two equal forms can be marked wrong](https://github.com/elostirion-corp/findings/tree/main/ELO-0004/v1)**<br>Answers whose last box holds a chain a = b = c, each value marked right alone, ArXivMath, January and February 2026 | [inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | [31](https://huggingface.co/datasets?author=MathArena&search=arxivmath-0) | 0 | [Deferred by the project](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7641) |
+| **[Right answers marked wrong: a product is read as a function](https://github.com/elostirion-corp/findings/tree/main/ELO-0005/v1)**<br>Answers whose last value MathArena marks right in another row of the same set, ArXivMath, April to June 2026 | [matharena](https://github.com/eth-sri/matharena) | [18](https://huggingface.co/datasets?author=MathArena&search=arxivmath-0) | 0 | [Reported, waiting](https://github.com/eth-sri/matharena/issues/54) |
 
 Each has its program, what it printed and the source to compare it with, in [findings](https://github.com/elostirion-corp/findings). What a project turns down stays listed.
 
