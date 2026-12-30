@@ -31,8 +31,8 @@ Each has its program, what it printed and the source to compare it with, in [fin
 - **Upstream.** Each report goes to the project's own tracker. The maintainers decide. A security fault goes to them privately first.
 - **For good.** Each finding keeps its day and its versions. What proves wrong is marked withdrawn, and stays.
 
-### Project Orthanc
+### Project Agamemnon
 
-The lab's first product, in development: how many of the payment alerts that a bank closed as harmless could still be wrong? [elostirion.us/orthanc](https://elostirion.us/orthanc/)
+The lab's first product, in development: how many of the payment alerts that a bank closed as harmless could still be wrong? [elostirion.us/agamemnon](https://elostirion.us/agamemnon/)
 
-<sub>Elostirion Corporation, being formed in Delaware, answers for every report it sends. Something here is wrong? [Tell the lab](https://elostirion.us/about/#investors).</sub>
+<sub>Elostirion Corporation, a Delaware corporation, answers for every report it sends. Something here is wrong? [Tell the lab](https://elostirion.us/about/#investors).</sub>
