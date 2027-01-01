@@ -33,6 +33,6 @@ Each has its program, what it printed and the source to compare it with, in [fin
 
 ### Project Agamemnon
 
-The lab's first product, in development: a check of payment alerts that a bank closed as harmless. So far it has run on made-up alerts only. [elostirion.us/agamemnon](https://elostirion.us/agamemnon/)
+The lab's first project, in development: a check of payment alerts that a bank closed as harmless. So far it has run on made-up alerts only. [elostirion.us/agamemnon](https://elostirion.us/agamemnon/)
 
 <sub>Elostirion Corporation, a Delaware corporation, answers for every report it sends. Something here is wrong? [Tell the lab](https://elostirion.us/about/#investors).</sub>
