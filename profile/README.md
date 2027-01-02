@@ -1,4 +1,4 @@
-<p align="center"><a href="https://elostirion.us"><img src="banner.png" width="100%" alt="As filed. As found. Is this number right? A dark tower of horned blades holding a glass stone."></a></p>
+<p align="center"><a href="https://elostirion.us"><img src="banner.png" width="100%" alt="No power unchecked. Is this number right? A dark tower of horned blades holding a glass stone."></a></p>
 
 **Elostirion is a research lab.** We look for wrong figures in the public data and code that AI and quantitative systems run on, settle them at the source, and take them to the people who can fix them.
 
